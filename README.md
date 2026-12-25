@@ -28,7 +28,7 @@
 ---
 
 ## 👨‍💻 ABOUT ME
-I am a Computer Science and Cybersecurity student focused on **secure backend architecture**, **applied cryptography**, and **AI systems** 
+I am a Computer Science and Cybersecurity student focused on **secure backend architecture**, **applied cryptography**, and **AI systems**         
 I design scalable application structures, build modern APIs with **Django** and **FastAPI**
 
 ---
